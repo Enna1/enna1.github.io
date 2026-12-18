@@ -163,7 +163,7 @@ Vector clock 解决了 lamport logical clock 的局限性，满足如下性质�
 Vector clock 上的偏序关系如下：
 
 - $VC_p = VC_q \quad \textup{iff} \enspace \forall k, \enspace VC_p[k] = VC_q[k]$
-- $VC_p \neq VC_q \quad \textup{iff} \enspace \exist k, \enspace VC_p[k] \neq VC_q[k]$
+- $VC_p \neq VC_q \quad \textup{iff} \enspace \exists k, \enspace VC_p[k] \neq VC_q[k]$
 - $VC_p \leq VC_q \quad \textup{iff} \enspace \forall k, \enspace VC_p[k] \leq VC_q[k]$
 - $VC_p < VC_q \quad \textup{iff} \enspace (VC_p \le VC_q \enspace \textup{and} \enspace VC_p \neq VC_q)$
 

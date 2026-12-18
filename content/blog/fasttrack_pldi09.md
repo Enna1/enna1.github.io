@@ -91,7 +91,7 @@ A trace $\alpha$ captures an execution of a multithreaded program by listing the
 
 如果两个线程访问同一个内存位置 (memory location)，至少有一个访问是写操作，并且这两个访问操作之间没有 happen-before 关系，那么说明这两个访存操作之间存在 data race。
 
-## Vector Clock and $DJIT^+$ Algorithm
+## Vector Clock and DJIT⁺ Algorithm {#vector-clock-and--algorithm}
 
 ### Vector Clock
 
@@ -132,7 +132,7 @@ $inc_t$ 表示递增 vector clock 的表示线程 $t$ 的那个元素。
   $inc_{t1}(C_2)\;=\;<5+1, 8> \;=\;<6, 8>$，
   $inc_{t2}(C_2)\;=\;<5, 8+1> \;=\;<5, 9>$
 
-### $DJIT^+$ Algorithm
+### DJIT⁺ Algorithm {#algorithm}
 
 $DJIT^+$ Algorithm 就是基于 vector clock 来检测 data race 的：
 

@@ -1,16 +1,15 @@
-<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
-
 <script>
-  MathJax = {
+  window.MathJax = {
     tex: {
       displayMath: [['\\[', '\\]'], ['$$', '$$']],  // block
-			inlineMath: [['\\(', '\\)'], ['$', '$']]      // inline
+      inlineMath: [['\\(', '\\)'], ['$', '$']]      // inline
     },
-    loader:{
+    loader: {
       load: ['ui/safe']
     },
-		options: {
-			enableMenu: false,
-		},
+    options: {
+      enableMenu: false,
+    },
   };
 </script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
